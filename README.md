@@ -12,6 +12,7 @@ I use agentic AI every day (Claude Code, GitHub Copilot) and turned it into my t
 - An AI agent on Dataverse in production, integrated into Microsoft Teams.
 - Agents and copilots with Copilot Studio, grounded in enterprise data (RAG) on Azure OpenAI.
 - A Power Apps code app (React and TypeScript) for desk booking.
+- [plantilla-ia-first](https://github.com/MarioParicio/plantilla-ia-first): the project template I use to work with AI agents, plus Claude Code hooks with their tests (in Spanish).
 - 2nd place at the BIZZ Summit 2025 hackathon.
 
 ## Certifications
@@ -41,6 +42,7 @@ Uso IA agéntica a diario (Claude Code, GitHub Copilot) y la he convertido en la
 - Un agente de IA sobre Dataverse en producción, integrado en Microsoft Teams.
 - Agentes y copilotos con Copilot Studio, apoyados en datos de empresa (RAG) sobre Azure OpenAI.
 - Una code app de Power Apps (React y TypeScript) para reservar puestos de trabajo.
+- [plantilla-ia-first](https://github.com/MarioParicio/plantilla-ia-first): la plantilla de proyecto con la que trabajo con agentes de IA, más controles automáticos para Claude Code con sus pruebas.
 - 2.º puesto en el hackathon de BIZZ Summit 2025.
 
 **Escribo sobre** certificaciones de Microsoft, IA en el trabajo real y lo que voy aprendiendo, en [LinkedIn](https://www.linkedin.com/in/mario-paricio-barea-874b1719a/).
